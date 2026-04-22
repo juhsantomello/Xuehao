@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Athenas House</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<fieldset>
+    <form>
+    <h1> Informações Pessoais</h1>
+    <div>
+       <label for="nome">Nome Completo:</label>
+       <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+        <div id="errorNome" class="error" style="display: none">O nome é obrigatório</div>
+    </div>
+
+
+    <label for="email">Email:</label>
+    <input type="email" name="email" id="email" placeholder="Digite seu email">
+
+    <label for="senha">Senha:</label>
+    <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+
+    <label for="sexo">Sexo:</label>
+    <select id="sexo" name="sexo">
+        <option value="M">Masculino</option>
+        <option value="F">Feminino</option>
+        <option value="O">Outro</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+    </form>
+    
+</fieldset>
+
+</body>
+</html>
